@@ -1,0 +1,5 @@
+﻿config.php
+.env
+*.sql
+*.log
+reset_*.php
